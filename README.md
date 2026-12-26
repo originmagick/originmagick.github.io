@@ -1,0 +1,1 @@
+# originmagick.github.io
